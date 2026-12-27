@@ -36,7 +36,7 @@ jobs:
           
           FOREIGN_IMAGE=$(echo "$line" | xargs) # 去除两端空格
           PURE_NAME=$(echo "$FOREIGN_IMAGE" | awk -F'/' '{print $NF}')
-          DOMESTIC_IMAGE="${{ secrets.ALIYUN_REGISTRY }}/my-ops/${PURE_NAME}"
+          DOMESTIC_IMAGE="${{ secrets.ALIYUN_REGISTRY }}/my-obs/${PURE_NAME}"
           
           echo "--------------------------------------------------"
           echo "开始同步: $FOREIGN_IMAGE"
