@@ -6,3 +6,4 @@
 # 其他常用基础镜像
 mysql:8.0.32
 centos:7.9.2009
+training/webapp
